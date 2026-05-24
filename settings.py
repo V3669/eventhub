@@ -39,7 +39,7 @@ MIDDLEWARE = [
     'events.middleware.RequestLoggingMiddleware',
 ]
 
-ROOT_URLCONF = 'eventhub.urls'
+ROOT_URLCONF = 'urls'
 
 TEMPLATES = [
     {
